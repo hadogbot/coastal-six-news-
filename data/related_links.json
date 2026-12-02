@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "group": "site",
+      "name": "大林蒲遷村計畫資訊-高雄市政府",
+      "type": "fb",
+      "url": "https://www.facebook.com/p/%E5%A4%A7%E6%9E%97%E8%92%B2%E9%81%B7%E6%9D%91%E8%A8%88%E7%95%AB%E8%B3%87%E8%A8%8A-%E9%AB%98%E9%9B%84%E5%B8%82%E6%94%BF%E5%BA%9C-100068828035855/"
+    },
+    {
+      "group": "site",
+      "name": "高雄市都市發展局 都市計畫書件",
+      "type": "site",
+      "url": "http://urban-web.kcg.gov.tw/"
+    },
+    {
+      "group": "site",
+      "name": "經濟部新聞稿：新材料循環園區環評作業",
+      "type": "site",
+      "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=118255"
+    },
+    {
+      "group": "site",
+      "name": "高雄市小港區公所",
+      "type": "site",
+      "url": "https://hdao.kcg.gov.tw/"
+    },
+    {
+      "group": "site",
+      "name": "小港區里辦公處一覽、里長名錄",
+      "type": "site",
+      "url": "https://hdao.kcg.gov.tw/Content_List.aspx?n=7525391A0A9CDD66"
+    },
+    {
+      "group": "site",
+      "name": "高雄市小港區公所",
+      "type": "fb",
+      "url": "https://www.facebook.com/SiaogangDistrictOffice/"
+    },
+    {
+      "group": "site",
+      "name": "維基百科：大林蒲遷村事件",
+      "type": "site",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%9E%97%E8%92%B2%E9%81%B7%E6%9D%91%E4%BA%8B%E4%BB%B6"
+    },
+    {
+      "group": "local",
+      "name": "大林蒲 鳳林宮",
+      "type": "fb",
+      "url": "https://www.facebook.com/GaoXiongShiDaLinPuFengLinGong/"
+    },
+    {
+      "group": "local",
+      "name": "邦坑 龍鳳宮",
+      "type": "fb",
+      "url": "https://www.facebook.com/GaoShiXiaoGangBangKengLongFengGong/"
+    },
+    {
+      "group": "local",
+      "name": "鳳鼻頭考古教育館",
+      "type": "fb",
+      "url": "https://www.facebook.com/p/%E9%B3%B3%E9%BC%BB%E9%A0%AD%E8%80%83%E5%8F%A4%E6%95%99%E8%82%B2%E9%A4%A8-Fengpitou-Archeology-Education-Center-100090868583898/"
+    },
+    {
+      "group": "local",
+      "name": "鳳興里里長 洪富賢",
+      "type": "fb",
+      "url": "https://www.facebook.com/p/%E5%B0%8F%E6%B8%AF%E5%8D%80%E9%B3%B3%E8%88%88%E9%87%8C%E9%87%8C%E9%95%B7-%E6%B4%AA%E5%AF%8C%E8%B3%A2-100057063985387/"
+    }
+  ]
+}

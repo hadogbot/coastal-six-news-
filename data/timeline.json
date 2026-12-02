@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "id": "plan-review",
+      "title": "都市計畫審議通過",
+      "date_text": "2025 年 10 月",
+      "status": "done",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20251029701775-430601"
+        }
+      ]
+    },
+    {
+      "id": "purchase-start",
+      "title": "啟動土地協議價購",
+      "date_text": "2026 年 1 月",
+      "status": "done",
+      "sources": [
+        {
+          "name": "聯合報",
+          "url": "https://udn.com/news/story/7327/9271245"
+        }
+      ]
+    },
+    {
+      "id": "eia",
+      "title": "園區環評通過",
+      "date_text": "2026 年 9 月 23 日",
+      "status": "done",
+      "sources": [
+        {
+          "name": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20260924700642-430104"
+        }
+      ]
+    },
+    {
+      "id": "briefings",
+      "title": "住商區協議價購說明會",
+      "date_text": "2026 年 4 月至 10 月底，108 場全部辦完",
+      "status": "done",
+      "sources": [
+        {
+          "name": "安傳媒",
+          "url": "https://annewsmedia.com/2026/11/25/regional-focus/23862"
+        }
+      ]
+    },
+    {
+      "id": "approval",
+      "title": "都市計畫與園區核定",
+      "date_text": "11 月都計審議完成；經濟部預計 2027 年第 1 季核定園區",
+      "status": "current",
+      "sources": [
+        {
+          "name": "中時",
+          "url": "https://www.chinatimes.com/realtimenews/20261125002874-260405"
+        },
+        {
+          "name": "安傳媒",
+          "url": "https://annewsmedia.com/2026/11/25/regional-focus/23862"
+        }
+      ]
+    },
+    {
+      "id": "lottery",
+      "title": "抽籤配地、發放價購款",
+      "date_text": "園區核定後啟動，最快 2027 年第 1 季",
+      "status": "upcoming",
+      "sources": [
+        {
+          "name": "中時",
+          "url": "https://www.chinatimes.com/realtimenews/20261125002874-260405"
+        },
+        {
+          "name": "壹蘋",
+          "url": "https://news.nextapple.com/property/20261125/C1279946AC4AB4A21D244231E1C40649"
+        }
+      ]
+    },
+    {
+      "id": "compensation",
+      "title": "發放補償費與獎勵金",
+      "date_text": "2027 年",
+      "status": "upcoming",
+      "sources": [
+        {
+          "name": "聯合報",
+          "url": "https://udn.com/news/story/7327/9278131"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "title": "領取安置地、開始蓋新家",
+      "date_text": "最快 2027 年 8 月",
+      "status": "upcoming",
+      "sources": [
+        {
+          "name": "壹蘋",
+          "url": "https://news.nextapple.com/property/20261125/C1279946AC4AB4A21D244231E1C40649"
+        },
+        {
+          "name": "安傳媒",
+          "url": "https://annewsmedia.com/2026/11/25/regional-focus/23862"
+        }
+      ]
+    }
+  ]
+}
